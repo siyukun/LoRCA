@@ -1,0 +1,21 @@
+seed: 42
+frame_count: 17
+target_width: 720
+target_height: 480
+train_clip_count: 160000
+test_clip_count: 1000
+source_id_column: source_video_id
+scene_id_column: scene_id
+video_path_column: video_path
+scene_start_column: scene_start_time
+scene_end_column: scene_end_time
+fps_column: fps
+caption_column: caption
+phash_threshold: 4
+xdog:
+  sigma: 0.8
+  k: 1.6
+  gamma: 0.98
+  epsilon: -0.1
+  phi: 10.0
+  binarize_threshold: 0

@@ -1,0 +1,12 @@
+LoRCA
+Yukun Si, Jing Xue, Rixin Zhou, and Xi Yang
+
+This product includes modified portions of the Finetrainers training runtime,
+which is distributed under the Apache License, Version 2.0.
+
+The LoRCA-specific model, training, metric, and software documentation
+changes are distributed under the same license.
+
+Third-party Python packages, pretrained models, evaluation repositories, model
+checkpoints, and dataset media retain their respective licenses. They are not
+relicensed by the software license in this repository.

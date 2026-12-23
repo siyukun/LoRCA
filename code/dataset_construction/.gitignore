@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+raw/
+processed/
+final/
+workspace/
+*.failures.json
+manifest_internal.csv
